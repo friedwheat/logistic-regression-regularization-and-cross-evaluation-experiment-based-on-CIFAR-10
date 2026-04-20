@@ -1,0 +1,68 @@
+[
+  {
+    "name": "raw",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "none",
+    "n_components": "",
+    "cv_mean": 0.26450000000000007,
+    "cv_std": 0.011335784048754644,
+    "test_accuracy": 0.308,
+    "sparsity": 0.0
+  },
+  {
+    "name": "pca_16",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "pca",
+    "n_components": 16,
+    "cv_mean": 0.271,
+    "cv_std": 0.016926310879810752,
+    "test_accuracy": 0.296,
+    "sparsity": 0.0
+  },
+  {
+    "name": "pca_32",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "pca",
+    "n_components": 32,
+    "cv_mean": 0.27649999999999997,
+    "cv_std": 0.020772578077840987,
+    "test_accuracy": 0.3,
+    "sparsity": 0.0
+  },
+  {
+    "name": "pca_64",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "pca",
+    "n_components": 64,
+    "cv_mean": 0.278,
+    "cv_std": 0.012288205727444492,
+    "test_accuracy": 0.298,
+    "sparsity": 0.0
+  },
+  {
+    "name": "pca_128",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "pca",
+    "n_components": 128,
+    "cv_mean": 0.266,
+    "cv_std": 0.004062019202317984,
+    "test_accuracy": 0.292,
+    "sparsity": 0.0
+  },
+  {
+    "name": "lda_9",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "lda",
+    "n_components": 9,
+    "cv_mean": 0.17850000000000002,
+    "cv_std": 0.009695359714832662,
+    "test_accuracy": 0.19,
+    "sparsity": 0.0
+  }
+]

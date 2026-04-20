@@ -1,0 +1,4 @@
+name,penalty,C,reduction,n_components,cv_mean,cv_std,test_accuracy,sparsity
+lr_none,none,,none,,0.1955,0.008860022573334677,0.192,0.0
+lr_l2_default,l2,1.0,none,,0.1955,0.008860022573334677,0.192,0.0
+lr_l1_default,l1,1.0,none,,0.197,0.0073143694191638966,0.194,0.0

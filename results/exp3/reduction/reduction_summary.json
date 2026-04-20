@@ -1,0 +1,23 @@
+{
+  "feature_name": "gray_24x24",
+  "feature_dim": 576,
+  "base_penalty": "l2",
+  "base_c": 0.01,
+  "pca_components": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "best_reduction_model": {
+    "name": "pca_64",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "pca",
+    "n_components": 64,
+    "cv_mean": 0.278,
+    "cv_std": 0.012288205727444492,
+    "test_accuracy": 0.298,
+    "sparsity": 0.0
+  }
+}

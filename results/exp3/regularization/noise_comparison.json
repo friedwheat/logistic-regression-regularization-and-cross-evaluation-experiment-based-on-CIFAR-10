@@ -1,0 +1,35 @@
+[
+  {
+    "name": "lr_none",
+    "penalty": "none",
+    "C": "",
+    "reduction": "none",
+    "n_components": "",
+    "cv_mean": 0.187,
+    "cv_std": 0.017131841699011812,
+    "test_accuracy": 0.17,
+    "sparsity": 0.0
+  },
+  {
+    "name": "lr_l2_best",
+    "penalty": "l2",
+    "C": 0.01,
+    "reduction": "none",
+    "n_components": "",
+    "cv_mean": 0.262,
+    "cv_std": 0.0100498756211209,
+    "test_accuracy": 0.278,
+    "sparsity": 0.0
+  },
+  {
+    "name": "lr_l1_best",
+    "penalty": "l1",
+    "C": 0.01,
+    "reduction": "none",
+    "n_components": "",
+    "cv_mean": 0.262,
+    "cv_std": 0.0100498756211209,
+    "test_accuracy": 0.276,
+    "sparsity": 0.0
+  }
+]

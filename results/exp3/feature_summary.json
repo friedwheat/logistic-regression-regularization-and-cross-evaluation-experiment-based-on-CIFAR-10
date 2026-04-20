@@ -1,0 +1,25 @@
+{
+  "feature_name": "gray_24x24",
+  "feature_dim": 576,
+  "train_shape": [
+    2000,
+    576
+  ],
+  "test_shape": [
+    500,
+    576
+  ],
+  "num_classes": 10,
+  "label_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cache_path": "results/exp3/feature_cache.npz",
+  "train_per_class": 200,
+  "test_per_class": 50,
+  "seed": 42,
+  "feature_names": [
+    "gray_4x4",
+    "gray_8x8",
+    "gray_12x12",
+    "gray_16x16",
+    "gray_24x24",
+    "gray_32x32",
+    "color_32x32x3"
+  ]
+}
